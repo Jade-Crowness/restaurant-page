@@ -1,10 +1,15 @@
 import foodHeading from "./food_heading.jpg";
+import { orderClicked } from "./menu.js";
+
 export const contentBundle = (() => {
     const contentImage = document.createElement("img");
     const headline = document.createElement("h2");
     const contentText = document.createElement("p");
     const contentLeft = document.createElement("div");
+
     const orderBtn = document.createElement("button");
+    orderBtn.classList.add("order");
+    orderBtn.addEventListener('click', orderClicked.resetContent);
 
     contentImage.src = foodHeading;
     headline.textContent = "Food Created With Love";
