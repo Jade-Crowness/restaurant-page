@@ -3,6 +3,7 @@
     padding: 0;
     margin: 0;
     font-family: sans-serif;
+    box-sizing: border-box;
 }
 
 body {
@@ -10,6 +11,7 @@ body {
     width: 100vw;
     display: grid;
     grid-template-rows: 1fr 1fr 1fr;
+    background-color: #fff4eb;
 }
 
 button:hover {
@@ -29,10 +31,27 @@ h1 {
     grid-column-start: 2;
     grid-column-end: 3;
     justify-self: center;
+    color: #3d1534;
 }
 
 nav {
-    justify-self: end;
+    justify-self: center;
+    display: flex;
+    /* grid-template-columns: 1fr 1fr 1fr;; */
+}
+
+nav > button {
+    border: none;
+    background-color: transparent;
+    padding: 10px;
+    color: #3d1534;
+}
+
+nav > button:hover {
+    background-color: #3d1534;
+    color: #fff4eb;
+    padding: 10px;
+    border-radius: 25px;
 }
 
 /* MAIN CONTENTS */
@@ -49,25 +68,70 @@ nav {
     height: 70vh;
     align-self: center;
     justify-self: center;
+    border: 2px solid aliceblue;
+    border-radius: 15px;
 }
 
-#content > div {
+#content > .contentLeft {
     display: grid;
     gap: 10px;
     align-self: center;
     justify-self: center;
+    margin-left: 15px;
 }
 
 #content > div > p {
     font-family: 1.2rem;
+    color: #3d1534;
 }
 
 #content > div > button {
-    width: 100px;;
+    width: 150px;
+    background-color: #3d1534;
+    color: #fff4eb;
+    border: none;
+    border-radius: 10px;
+    line-height: 2.5;
+    transition: all .38s cubic-bezier(.2,.8,.2,1);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+
+#content > div > button:hover {
+    transform:scale(.88);
+}
+
+.contentLeft > h2, p {
+    color: #3d1534;
+}
+
+/* MENU CONTENTS */
+.food {
+    display: grid;
+    grid-template-rows: 1fr 0.2fr 0.2fr 0.2fr 0.2fr;
+    justify-content: center;
+    align-content: center;
+}
+.food > img {
+    width: auto;
+    max-height: 100%;
+    max-width: 100%;
+    background-size: contain;
+    height: 20vh;
+}
+
+.food > button {
+    height: 30px;
 }
 
 
 /* FOOTER */
 #footer {
     height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #3d1534;
 }

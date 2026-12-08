@@ -6,6 +6,7 @@ export const contentBundle = (() => {
     const headline = document.createElement("h2");
     const contentText = document.createElement("p");
     const contentLeft = document.createElement("div");
+    contentLeft.classList.add("contentLeft");
 
     const orderBtn = document.createElement("button");
     orderBtn.classList.add("order");
