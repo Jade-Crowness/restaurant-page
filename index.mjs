@@ -8,6 +8,56 @@
  */
 /******/ var __webpack_modules__ = ({
 
+/***/ "./src/components/Tteokbokki.jpg"
+/*!***************************************!*\
+  !*** ./src/components/Tteokbokki.jpg ***!
+  \***************************************/
+(module, __unused_webpack_exports, __webpack_require__) {
+
+eval("{module.exports = __webpack_require__.p + \"68d3c697b843807b9e9e.jpg\";\n\n//# sourceURL=webpack://restaurant-page/./src/components/Tteokbokki.jpg?\n}");
+
+/***/ },
+
+/***/ "./src/components/dumplings.jpg"
+/*!**************************************!*\
+  !*** ./src/components/dumplings.jpg ***!
+  \**************************************/
+(module, __unused_webpack_exports, __webpack_require__) {
+
+eval("{module.exports = __webpack_require__.p + \"61e6cd9f7a17c8349cab.jpg\";\n\n//# sourceURL=webpack://restaurant-page/./src/components/dumplings.jpg?\n}");
+
+/***/ },
+
+/***/ "./src/components/fried_chicken.jpg"
+/*!******************************************!*\
+  !*** ./src/components/fried_chicken.jpg ***!
+  \******************************************/
+(module, __unused_webpack_exports, __webpack_require__) {
+
+eval("{module.exports = __webpack_require__.p + \"20db3bff31424846040b.jpg\";\n\n//# sourceURL=webpack://restaurant-page/./src/components/fried_chicken.jpg?\n}");
+
+/***/ },
+
+/***/ "./src/components/gimbap.jpg"
+/*!***********************************!*\
+  !*** ./src/components/gimbap.jpg ***!
+  \***********************************/
+(module, __unused_webpack_exports, __webpack_require__) {
+
+eval("{module.exports = __webpack_require__.p + \"977a568f5dcf72be1598.jpg\";\n\n//# sourceURL=webpack://restaurant-page/./src/components/gimbap.jpg?\n}");
+
+/***/ },
+
+/***/ "./src/components/ramen.jpg"
+/*!**********************************!*\
+  !*** ./src/components/ramen.jpg ***!
+  \**********************************/
+(module, __unused_webpack_exports, __webpack_require__) {
+
+eval("{module.exports = __webpack_require__.p + \"4231bb218d913de8d923.jpg\";\n\n//# sourceURL=webpack://restaurant-page/./src/components/ramen.jpg?\n}");
+
+/***/ },
+
 /***/ "./src/components/sushi.jpg"
 /*!**********************************!*\
   !*** ./src/components/sushi.jpg ***!
@@ -54,7 +104,7 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _co
   \*********************/
 (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   orderClicked: () => (/* binding */ orderClicked)\n/* harmony export */ });\n/* harmony import */ var _components_sushi_jpg__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./components/sushi.jpg */ \"./src/components/sushi.jpg\");\nconst content = document.querySelector(\"#content\");\n\n\nconst orderClicked = (() => {\n    \n    function resetContent() {\n        content.textContent = \"\";\n        content.style.gridTemplateColumns = \"1fr 1fr 1fr\"\n        const foodArray = [];\n        \n        class Food{\n            constructor(name, img, description, price){\n                this.name = name;\n                this.img = img;\n                this.price = price;\n                this.description = description\n            }\n        }\n\n        // Sushi\n        const sushiDesc = \"Created from fresh salmon\";\n        const sushiImg = _components_sushi_jpg__WEBPACK_IMPORTED_MODULE_0__;\n        const sushi = new Food(\"Sushi\", _components_sushi_jpg__WEBPACK_IMPORTED_MODULE_0__, sushiDesc, 20);\n        foodArray.push(sushi);\n\n        if(foodArray.length > 0) {\n            for (let food of foodArray) {\n                // Container to hold the food information\n                const foodContainer = document.createElement(\"div\");\n                foodContainer.classList.add(\"food\");\n                // Food information\n                const foodName = document.createElement(\"p\");\n                const foodImg = document.createElement(\"img\");\n                const foodPrice = document.createElement(\"p\");\n                const foodDesc = document.createElement(\"p\");\n                const foodOrderBtn = document.createElement(\"button\");\n                // Adding information\n                foodImg.src = food.img;\n                foodName.textContent = food.name;\n                foodPrice.textContent = `Price : $${food.price}`;\n                foodDesc.textContent = food.description;\n                foodOrderBtn.textContent = \"Order\";\n                // Appending information to the container\n                foodContainer.appendChild(foodImg);\n                foodContainer.appendChild(foodName);\n                foodContainer.appendChild(foodPrice);\n                foodContainer.appendChild(foodDesc);\n                foodContainer.appendChild(foodOrderBtn);\n                // Appending to the content\n                content.appendChild(foodContainer);\n\n            }\n        }\n\n        // const meow = document.createElement('div');\n        // meow.classList.add(\"food\");\n        // content.appendChild(meow);\n\n        // const nyaa = document.createElement('div');\n        // nyaa.classList.add(\"food\");\n        // content.appendChild(nyaa);\n\n        // const hmph = document.createElement('div');\n        // hmph.classList.add(\"food\");\n        // content.appendChild(hmph);\n\n        // const watashi = document.createElement('div');\n        // watashi.classList.add(\"food\");\n        // content.appendChild(watashi);\n    }\n    return {resetContent};\n})();\n\n\n//# sourceURL=webpack://restaurant-page/./src/menu.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   orderClicked: () => (/* binding */ orderClicked)\n/* harmony export */ });\n/* harmony import */ var _components_sushi_jpg__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./components/sushi.jpg */ \"./src/components/sushi.jpg\");\n/* harmony import */ var _components_ramen_jpg__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./components/ramen.jpg */ \"./src/components/ramen.jpg\");\n/* harmony import */ var _components_dumplings_jpg__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./components/dumplings.jpg */ \"./src/components/dumplings.jpg\");\n/* harmony import */ var _components_fried_chicken_jpg__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./components/fried_chicken.jpg */ \"./src/components/fried_chicken.jpg\");\n/* harmony import */ var _components_gimbap_jpg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./components/gimbap.jpg */ \"./src/components/gimbap.jpg\");\n/* harmony import */ var _components_Tteokbokki_jpg__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./components/Tteokbokki.jpg */ \"./src/components/Tteokbokki.jpg\");\nconst content = document.querySelector(\"#content\");\n\n// Image Import\n\n\n\n\n\n\n\nconst orderClicked = (() => {\n    \n    function resetContent() {\n        content.textContent = \"\";\n        content.style.gridTemplateColumns = \"1fr 1fr 1fr\"\n        const foodMenu = [];\n        \n        class Food{\n            constructor(name, img, description, price){\n                this.name = name;\n                this.img = img;\n                this.price = price;\n                this.description = description\n            }\n        }\n\n        // Sushi\n        const sushiDesc = \"Created using fresh sea Salmon procured directly.\";\n        const sushiImg = _components_sushi_jpg__WEBPACK_IMPORTED_MODULE_0__;\n        const sushi = new Food(\"SUSHI\", sushiImg, sushiDesc, 20);\n        foodMenu.push(sushi);\n\n        // Ramen\n        const ramenDesc = \"Created using noodles made freshly on the store with fresh ingredients.\";\n        const ramenImg = _components_ramen_jpg__WEBPACK_IMPORTED_MODULE_1__;\n        const ramen = new Food(\"RAMEN\", ramenImg, ramenDesc, 15);\n        foodMenu.push(ramen);\n\n        // Dumplings\n        const dumplingsDesc = \"Created from fresh flour and meats.\";\n        const dumplingsImg = _components_dumplings_jpg__WEBPACK_IMPORTED_MODULE_2__;\n        const dumplings = new Food(\"DUMPLINGS\", dumplingsImg, dumplingsDesc, 20);\n        foodMenu.push(dumplings);\n\n        // Fried Chicken\n        const friedChickenDesc = \"Dish made from fresh meats directly imported from the farm.\";\n        const friedChickenImg = _components_fried_chicken_jpg__WEBPACK_IMPORTED_MODULE_3__;\n        const friedChicken = new Food(\"FRIED CHICKEN\", friedChickenImg, friedChickenDesc, 15);\n        foodMenu.push(friedChicken);\n\n        // Gimbap\n        const gimbapDesc = \"Created from fresh vegetables, fish, and kimchi.\";\n        const gimbapImg = _components_gimbap_jpg__WEBPACK_IMPORTED_MODULE_4__;\n        const gimbap = new Food(\"GIMBAP\", gimbapImg, gimbapDesc, 10);\n        foodMenu.push(gimbap);\n\n        // Tteokbokki\n        const tteokbokkiDesc = \"Made using fresh direct farm imported rice.\";\n        const tteokbokkiImg = _components_Tteokbokki_jpg__WEBPACK_IMPORTED_MODULE_5__;\n        const tteokbokki = new Food(\"TTEOKBOKKI\", tteokbokkiImg, tteokbokkiDesc, 25);\n        foodMenu.push(tteokbokki);\n\n        if(foodMenu.length > 0) {\n            for (let food of foodMenu) {\n                // Container to hold the food information\n                const foodContainer = document.createElement(\"div\");\n                foodContainer.classList.add(\"food\");\n                // Food information\n                const foodName = document.createElement(\"p\");\n                foodName.style.fontWeight = \"bold\";\n                foodName.style.justifySelf = \"center\";\n\n                const foodImg = document.createElement(\"img\");\n                const foodPrice = document.createElement(\"p\");\n                foodPrice.style.justifySelf = \"center\";\n\n                const foodDesc = document.createElement(\"p\");\n                foodDesc.style.justifySelf = \"center\";\n                foodDesc.style.fontStyle = \"italic\";\n                foodDesc.style.color = \"gray\";\n                foodDesc.style.maxWidth = \"50%\"\n                foodDesc.style.alignSelf = \"center\";\n\n                const foodOrderBtn = document.createElement(\"button\");\n                foodOrderBtn.style.justifySelf = \"center\";\n                // Adding information\n                foodImg.src = food.img;\n                foodName.textContent = food.name;\n                foodPrice.textContent = `Price : $${food.price}`;\n                foodDesc.textContent = food.description;\n                foodOrderBtn.textContent = \"Order\";\n                // Appending information to the container\n                foodContainer.appendChild(foodImg);\n                foodContainer.appendChild(foodName);\n                foodContainer.appendChild(foodDesc);\n                foodContainer.appendChild(foodPrice);\n                foodContainer.appendChild(foodOrderBtn);\n                // Appending to the content\n                content.appendChild(foodContainer);\n\n            }\n        }\n    }\n    return {resetContent};\n})();\n\n\n//# sourceURL=webpack://restaurant-page/./src/menu.js?\n}");
 
 /***/ }
 
