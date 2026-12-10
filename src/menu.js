@@ -1,12 +1,19 @@
 const content = document.querySelector("#content");
+
+// Image Import
 import sushiFood from "./components/sushi.jpg";
+import ramenFood from "./components/ramen.jpg";
+import dumplingsFood from "./components/dumplings.jpg";
+import friedChickenFood from "./components/fried_chicken.jpg";
+import gimbapFood from "./components/gimbap.jpg";
+import tteokbokkiFood from "./components/Tteokbokki.jpg";
 
 export const orderClicked = (() => {
     
     function resetContent() {
         content.textContent = "";
         content.style.gridTemplateColumns = "1fr 1fr 1fr"
-        const foodArray = [];
+        const foodMenu = [];
         
         class Food{
             constructor(name, img, description, price){
@@ -18,22 +25,64 @@ export const orderClicked = (() => {
         }
 
         // Sushi
-        const sushiDesc = "Created from fresh salmon";
+        const sushiDesc = "Created using fresh sea Salmon procured directly.";
         const sushiImg = sushiFood;
-        const sushi = new Food("Sushi", sushiFood, sushiDesc, 20);
-        foodArray.push(sushi);
+        const sushi = new Food("SUSHI", sushiImg, sushiDesc, 20);
+        foodMenu.push(sushi);
 
-        if(foodArray.length > 0) {
-            for (let food of foodArray) {
+        // Ramen
+        const ramenDesc = "Created using noodles made freshly on the store with fresh ingredients.";
+        const ramenImg = ramenFood;
+        const ramen = new Food("RAMEN", ramenImg, ramenDesc, 15);
+        foodMenu.push(ramen);
+
+        // Dumplings
+        const dumplingsDesc = "Created from fresh flour and meats.";
+        const dumplingsImg = dumplingsFood;
+        const dumplings = new Food("DUMPLINGS", dumplingsImg, dumplingsDesc, 20);
+        foodMenu.push(dumplings);
+
+        // Fried Chicken
+        const friedChickenDesc = "Dish made from fresh meats directly imported from the farm.";
+        const friedChickenImg = friedChickenFood;
+        const friedChicken = new Food("FRIED CHICKEN", friedChickenImg, friedChickenDesc, 15);
+        foodMenu.push(friedChicken);
+
+        // Gimbap
+        const gimbapDesc = "Created from fresh vegetables, fish, and kimchi.";
+        const gimbapImg = gimbapFood;
+        const gimbap = new Food("GIMBAP", gimbapImg, gimbapDesc, 10);
+        foodMenu.push(gimbap);
+
+        // Tteokbokki
+        const tteokbokkiDesc = "Made using fresh direct farm imported rice.";
+        const tteokbokkiImg = tteokbokkiFood;
+        const tteokbokki = new Food("TTEOKBOKKI", tteokbokkiImg, tteokbokkiDesc, 25);
+        foodMenu.push(tteokbokki);
+
+        if(foodMenu.length > 0) {
+            for (let food of foodMenu) {
                 // Container to hold the food information
                 const foodContainer = document.createElement("div");
                 foodContainer.classList.add("food");
                 // Food information
                 const foodName = document.createElement("p");
+                foodName.style.fontWeight = "bold";
+                foodName.style.justifySelf = "center";
+
                 const foodImg = document.createElement("img");
                 const foodPrice = document.createElement("p");
+                foodPrice.style.justifySelf = "center";
+
                 const foodDesc = document.createElement("p");
+                foodDesc.style.justifySelf = "center";
+                foodDesc.style.fontStyle = "italic";
+                foodDesc.style.color = "gray";
+                foodDesc.style.maxWidth = "50%"
+                foodDesc.style.alignSelf = "center";
+
                 const foodOrderBtn = document.createElement("button");
+                foodOrderBtn.style.justifySelf = "center";
                 // Adding information
                 foodImg.src = food.img;
                 foodName.textContent = food.name;
@@ -43,30 +92,14 @@ export const orderClicked = (() => {
                 // Appending information to the container
                 foodContainer.appendChild(foodImg);
                 foodContainer.appendChild(foodName);
-                foodContainer.appendChild(foodPrice);
                 foodContainer.appendChild(foodDesc);
+                foodContainer.appendChild(foodPrice);
                 foodContainer.appendChild(foodOrderBtn);
                 // Appending to the content
                 content.appendChild(foodContainer);
 
             }
         }
-
-        // const meow = document.createElement('div');
-        // meow.classList.add("food");
-        // content.appendChild(meow);
-
-        // const nyaa = document.createElement('div');
-        // nyaa.classList.add("food");
-        // content.appendChild(nyaa);
-
-        // const hmph = document.createElement('div');
-        // hmph.classList.add("food");
-        // content.appendChild(hmph);
-
-        // const watashi = document.createElement('div');
-        // watashi.classList.add("food");
-        // content.appendChild(watashi);
     }
     return {resetContent};
 })();
