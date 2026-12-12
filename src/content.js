@@ -1,9 +1,10 @@
-import foodHeading from "./food_heading.jpg";
+import foodHeading from "./food_heading.png";
 import { orderClicked } from "./menu.js";
 
 export const contentBundle = (() => {
     const contentImage = document.createElement("img");
     const headline = document.createElement("h2");
+    headline.style.fontSize = "2rem";
     const contentText = document.createElement("p");
     const contentLeft = document.createElement("div");
     contentLeft.classList.add("contentLeft");
@@ -14,7 +15,7 @@ export const contentBundle = (() => {
 
     contentImage.src = foodHeading;
     headline.textContent = "Food Created With Love";
-    contentText.textContent = "The ingredients used in the food is fresh and chemical free. The delivery of the food is done using high technological fast vehical so that it reaches you in warm temperature and you can enjoy it fresh out of the kitchen. Furthermore, The price is affordable so you can find a dish that suits for the occasion. What are you wating for? order with the button below!";
+    contentText.textContent = "Food made with FRESH and CHEMICAL FREE ingredients. Not only is it AFFORDABLE but it will also reach you FAST and WARM. Why don't you try it for yourself by clicking the button below?";
     orderBtn.textContent = "Order Food";
 
     contentLeft.appendChild(headline);
