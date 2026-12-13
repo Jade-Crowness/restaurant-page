@@ -68,13 +68,13 @@ eval("{module.exports = __webpack_require__.p + \"5ff24de098a945b437e0.jpg\";\n\
 
 /***/ },
 
-/***/ "./src/food_heading.jpg"
+/***/ "./src/food_heading.png"
 /*!******************************!*\
-  !*** ./src/food_heading.jpg ***!
+  !*** ./src/food_heading.png ***!
   \******************************/
 (module, __unused_webpack_exports, __webpack_require__) {
 
-eval("{module.exports = __webpack_require__.p + \"3e9a4c328df77583d0e7.jpg\";\n\n//# sourceURL=webpack://restaurant-page/./src/food_heading.jpg?\n}");
+eval("{module.exports = __webpack_require__.p + \"e1b8822e71ecd8bac83c.png\";\n\n//# sourceURL=webpack://restaurant-page/./src/food_heading.png?\n}");
 
 /***/ },
 
@@ -84,7 +84,7 @@ eval("{module.exports = __webpack_require__.p + \"3e9a4c328df77583d0e7.jpg\";\n\
   \************************/
 (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   contentBundle: () => (/* binding */ contentBundle)\n/* harmony export */ });\n/* harmony import */ var _food_heading_jpg__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./food_heading.jpg */ \"./src/food_heading.jpg\");\n/* harmony import */ var _menu_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./menu.js */ \"./src/menu.js\");\n\n\n\nconst contentBundle = (() => {\n    const contentImage = document.createElement(\"img\");\n    const headline = document.createElement(\"h2\");\n    const contentText = document.createElement(\"p\");\n    const contentLeft = document.createElement(\"div\");\n    contentLeft.classList.add(\"contentLeft\");\n\n    const orderBtn = document.createElement(\"button\");\n    orderBtn.classList.add(\"order\");\n    orderBtn.addEventListener('click', _menu_js__WEBPACK_IMPORTED_MODULE_1__.orderClicked.resetContent);\n\n    contentImage.src = _food_heading_jpg__WEBPACK_IMPORTED_MODULE_0__;\n    headline.textContent = \"Food Created With Love\";\n    contentText.textContent = \"The ingredients used in the food is fresh and chemical free. The delivery of the food is done using high technological fast vehical so that it reaches you in warm temperature and you can enjoy it fresh out of the kitchen. Furthermore, The price is affordable so you can find a dish that suits for the occasion. What are you wating for? order with the button below!\";\n    orderBtn.textContent = \"Order Food\";\n\n    contentLeft.appendChild(headline);\n    contentLeft.appendChild(contentText);\n    contentLeft.appendChild(orderBtn);\n\n    return {contentImage, contentLeft};\n})();\n\n//# sourceURL=webpack://restaurant-page/./src/content.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   contentBundle: () => (/* binding */ contentBundle)\n/* harmony export */ });\n/* harmony import */ var _food_heading_png__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./food_heading.png */ \"./src/food_heading.png\");\n/* harmony import */ var _menu_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./menu.js */ \"./src/menu.js\");\n\n\n\nconst contentBundle = (() => {\n    const contentImage = document.createElement(\"img\");\n    const headline = document.createElement(\"h2\");\n    headline.style.fontSize = \"2rem\";\n    const contentText = document.createElement(\"p\");\n    const contentLeft = document.createElement(\"div\");\n    contentLeft.classList.add(\"contentLeft\");\n\n    const orderBtn = document.createElement(\"button\");\n    orderBtn.classList.add(\"order\");\n    orderBtn.addEventListener('click', _menu_js__WEBPACK_IMPORTED_MODULE_1__.orderClicked.resetContent);\n\n    contentImage.src = _food_heading_png__WEBPACK_IMPORTED_MODULE_0__;\n    headline.textContent = \"Food Created With Love\";\n    contentText.textContent = \"Food made with FRESH and CHEMICAL FREE ingredients. Not only is it AFFORDABLE but it will also reach you FAST and WARM. Why don't you try it for yourself by clicking the button below?\";\n    orderBtn.textContent = \"Order Food\";\n\n    contentLeft.appendChild(headline);\n    contentLeft.appendChild(contentText);\n    contentLeft.appendChild(orderBtn);\n\n    return {contentImage, contentLeft};\n})();\n\n//# sourceURL=webpack://restaurant-page/./src/content.js?\n}");
 
 /***/ },
 
@@ -94,7 +94,7 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpa
   \**********************/
 (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _content_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./content.js */ \"./src/content.js\");\n/* harmony import */ var _menu_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./menu.js */ \"./src/menu.js\");\n\n\n\n\nconst content = document.querySelector(\"#content\");\nconst order = document.querySelector(\".order\");\n\ncontent.appendChild(_content_js__WEBPACK_IMPORTED_MODULE_0__.contentBundle.contentLeft);\ncontent.appendChild(_content_js__WEBPACK_IMPORTED_MODULE_0__.contentBundle.contentImage);\n\norder.addEventListener(\"click\", _menu_js__WEBPACK_IMPORTED_MODULE_1__.orderClicked.resetContent);\n\n\n\n//# sourceURL=webpack://restaurant-page/./src/index.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _content_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./content.js */ \"./src/content.js\");\n/* harmony import */ var _menu_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./menu.js */ \"./src/menu.js\");\n\n\n\n\nconst content = document.querySelector(\"#content\");\nconst order = document.querySelector(\".order\");\nconst header = document.querySelector(\"h1\");\n\ncontent.appendChild(_content_js__WEBPACK_IMPORTED_MODULE_0__.contentBundle.contentLeft);\ncontent.appendChild(_content_js__WEBPACK_IMPORTED_MODULE_0__.contentBundle.contentImage);\n\norder.addEventListener(\"click\", _menu_js__WEBPACK_IMPORTED_MODULE_1__.orderClicked.resetContent);\n\nheader.addEventListener(\"click\", function() {\n    window.location.reload();\n});\n\n\n\n//# sourceURL=webpack://restaurant-page/./src/index.js?\n}");
 
 /***/ },
 
