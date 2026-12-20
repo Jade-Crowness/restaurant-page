@@ -16,48 +16,48 @@ export const orderClicked = (() => {
         const foodMenu = [];
         
         class Food{
-            constructor(name, img, description, price){
+            constructor(name, img, price){
                 this.name = name;
                 this.img = img;
                 this.price = price;
-                this.description = description
+                // this.description = description
             }
         }
 
         // Sushi
         const sushiDesc = "Created using fresh sea Salmon procured directly.";
         const sushiImg = sushiFood;
-        const sushi = new Food("SUSHI", sushiImg, sushiDesc, 20);
+        const sushi = new Food("SUSHI", sushiImg, 20);
         foodMenu.push(sushi);
 
         // Ramen
         const ramenDesc = "Created using noodles made freshly on the store with fresh ingredients.";
         const ramenImg = ramenFood;
-        const ramen = new Food("RAMEN", ramenImg, ramenDesc, 15);
+        const ramen = new Food("RAMEN", ramenImg, 15);
         foodMenu.push(ramen);
 
         // Dumplings
         const dumplingsDesc = "Created from fresh flour and meats.";
         const dumplingsImg = dumplingsFood;
-        const dumplings = new Food("DUMPLINGS", dumplingsImg, dumplingsDesc, 20);
+        const dumplings = new Food("DUMPLINGS", dumplingsImg, 20);
         foodMenu.push(dumplings);
 
         // Fried Chicken
         const friedChickenDesc = "Dish made from fresh meats directly imported from the farm.";
         const friedChickenImg = friedChickenFood;
-        const friedChicken = new Food("FRIED CHICKEN", friedChickenImg, friedChickenDesc, 15);
+        const friedChicken = new Food("FRIED CHICKEN", friedChickenImg, 15);
         foodMenu.push(friedChicken);
 
         // Gimbap
         const gimbapDesc = "Created from fresh vegetables, fish, and kimchi.";
         const gimbapImg = gimbapFood;
-        const gimbap = new Food("GIMBAP", gimbapImg, gimbapDesc, 10);
+        const gimbap = new Food("GIMBAP", gimbapImg, 10);
         foodMenu.push(gimbap);
 
         // Tteokbokki
         const tteokbokkiDesc = "Made using fresh direct farm imported rice.";
         const tteokbokkiImg = tteokbokkiFood;
-        const tteokbokki = new Food("TTEOKBOKKI", tteokbokkiImg, tteokbokkiDesc, 25);
+        const tteokbokki = new Food("TTEOKBOKKI", tteokbokkiImg, 25);
         foodMenu.push(tteokbokki);
 
         if(foodMenu.length > 0) {
@@ -74,12 +74,12 @@ export const orderClicked = (() => {
                 const foodPrice = document.createElement("p");
                 foodPrice.style.justifySelf = "center";
 
-                const foodDesc = document.createElement("p");
-                foodDesc.style.justifySelf = "center";
-                foodDesc.style.fontStyle = "italic";
-                foodDesc.style.color = "gray";
-                foodDesc.style.maxWidth = "50%"
-                foodDesc.style.alignSelf = "center";
+                // const foodDesc = document.createElement("p");
+                // foodDesc.style.justifySelf = "center";
+                // foodDesc.style.fontStyle = "italic";
+                // foodDesc.style.color = "gray";
+                // foodDesc.style.maxWidth = "50%"
+                // foodDesc.style.alignSelf = "center";
 
                 const foodOrderBtn = document.createElement("button");
                 foodOrderBtn.style.justifySelf = "center";
@@ -87,12 +87,12 @@ export const orderClicked = (() => {
                 foodImg.src = food.img;
                 foodName.textContent = food.name;
                 foodPrice.textContent = `Price : $${food.price}`;
-                foodDesc.textContent = food.description;
+                // foodDesc.textContent = food.description;
                 foodOrderBtn.textContent = "Order";
                 // Appending information to the container
                 foodContainer.appendChild(foodImg);
                 foodContainer.appendChild(foodName);
-                foodContainer.appendChild(foodDesc);
+                // foodContainer.appendChild(foodDesc);
                 foodContainer.appendChild(foodPrice);
                 foodContainer.appendChild(foodOrderBtn);
                 // Appending to the content

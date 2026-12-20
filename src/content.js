@@ -14,8 +14,9 @@ export const contentBundle = (() => {
     orderBtn.addEventListener('click', orderClicked.resetContent);
 
     contentImage.src = foodHeading;
-    headline.textContent = "Food Created With Love";
+    headline.textContent = "FOOD CREATED WITH LOVE";
     contentText.textContent = "Food made with FRESH and CHEMICAL FREE ingredients. Not only is it AFFORDABLE but it will also reach you FAST and WARM. Why don't you try it for yourself by clicking the button below?";
+    contentText.style.fontSize = "1rem";
     orderBtn.textContent = "Order Food";
 
     contentLeft.appendChild(headline);
