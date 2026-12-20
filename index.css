@@ -42,22 +42,24 @@ header {
     display: grid;
     align-items: center;
     grid-template-columns: 1fr 1fr 1fr;
-    height: 15vh;
-    color: #3d1534;
-    border-bottom: 2px solid #3d1534;
+    color: aliceblue;
+    background-color: #552341;
 }
 
 h1 {
     cursor: pointer;
     font-family: josefin-sans;
-    grid-column-start: 2;
-    grid-column-end: 3;
-    justify-self: center;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    justify-self: left;
+    margin-left: 15px;
 }
 
 nav {
-    justify-self: center;
+    justify-self: right;
     display: flex;
+    grid-column-start: 3;
+    grid-column-end: 4;
 }
 
 nav > button {
@@ -66,6 +68,7 @@ nav > button {
     border: none;
     background-color: transparent;
     padding: 10px;
+    color: aliceblue;
 }
 
 nav > button:hover {
@@ -105,14 +108,14 @@ nav > button:hover {
 #content > div > p {
     font-family: lato-regular;
     font-size: 1.3rem;
-    color: #3d1534;
+    color: #552341;
     max-width: 90%;
 }
 
 #content > div > button {
     width: 150px;
-    background-color: #3d1534;
-    color: #fff4eb;
+    background-color: #552341;
+    color: aliceblue;
     border: none;
     border-radius: 10px;
     line-height: 2.5;
@@ -128,7 +131,7 @@ nav > button:hover {
 }
 
 .contentLeft > h2, p {
-    color: #3d1534;
+    color: #552341;
 }
 
 /* MENU CONTENTS */
@@ -158,9 +161,10 @@ nav > button:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: #fff4eb;
-    background-color: #3d1534;
+    color: aliceblue;
+    background-color: #552341;
     padding: 10px;
+    font-size: 1.5rem;
 }
 
 /*# sourceMappingURL=index.css.map*/
